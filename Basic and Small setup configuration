@@ -1,0 +1,22 @@
+This project contains the basic configuration for a MikroTik router, designed to provide a secure and functional starting point for small networks.
+The configuration covers the essential steps needed to bring a MikroTik device online and ready for further customization.
+
+ Features Included:
+
+* Identity Setup – Assigning a unique name to the router for easy identification.
+* Admin Password – Securing the router by setting a strong admin password.
+* WAN & LAN Interfaces – Configuring IP addresses for both internet (WAN) and local network (LAN).
+* DHCP Server – Enabling automatic IP assignment for LAN clients.
+* NAT (Masquerade) – Allowing LAN clients to access the internet through the WAN connection.
+* Basic Firewall Rules – Protecting the router and network against unauthorized access.
+* DNS Setup – Configuring reliable DNS servers for name resolution.
+
+ Use Case:
+
+This configuration is ideal for:
+
+* Home networks
+* Small offices
+* Initial setup before applying advanced features like VPN, QoS, or Hotspot.
+
+By applying this basic configuration, a MikroTik router becomes ready for everyday use, while maintaining security and flexibility for future network expansion.
